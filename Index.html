@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula sobre E-commerce</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+        }
+        .section-card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .section-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+        }
+        .icon-container {
+            width: 60px;
+            height: 60px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+    </style>
+</head>
+<body class="text-gray-700">
+    <!-- Header -->
+    <header class="bg-gradient-to-r from-blue-600 to-blue-500 text-white py-16 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto text-center" data-aos="fade-up">
+            <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-4">Aula sobre E-commerce</h1>
+            <p class="text-lg sm:text-xl text-blue-100">Trabalho desenvolvido por Alan, Giulia, Felipe e Jennifer</p>
+            <div class="mt-8">
+                <i data-feather="shopping-cart" class="w-12 h-12 mx-auto"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-12">
+        <!-- Introdução -->
+        <section class="section-card p-6 sm:p-8" data-aos="fade-up">
+            <div class="flex items-start mb-6">
+                <div class="icon-container bg-blue-50 text-blue-600 mr-4">
+                    <i data-feather="info" class="w-6 h-6"></i>
+                </div>
+                <h2 class="text-2xl font-semibold text-gray-800">Introdução</h2>
+            </div>
+            <div class="space-y-4 text-gray-600">
+                <p>E-commerce, ou comércio eletrônico, refere-se à compra e venda de produtos ou serviços pela internet. Essa modalidade revolucionou o modo como consumidores e empresas interagem no mercado.</p>
+                <p>O e-commerce tem sido fundamental no crescimento do comércio global, permitindo que empresas de todos os portes alcancem clientes em qualquer lugar do mundo. Além disso, transformou profundamente o comportamento de consumo, oferecendo conveniência, variedade e acesso 24 horas por dia.</p>
+            </div>
+        </section>
+
+        <!-- O que é E-commerce -->
+        <section class="section-card p-6 sm:p-8" data-aos="fade-up">
+            <div class="flex items-start mb-6">
+                <div class="icon-container bg-blue-50 text-blue-600 mr-4">
+                    <i data-feather="shopping-bag" class="w-6 h-6"></i>
+                </div>
+                <h2 class="text-2xl font-semibold text-gray-800">O que é E-commerce e para que serve</h2>
+            </div>
+            <div class="space-y-4 text-gray-600">
+                <p>E-commerce é um modelo de negócios que permite transações comerciais (compra e venda) através da internet, utilizando plataformas digitais como websites ou aplicativos móveis.</p>
+                <p class="font-medium text-gray-700">Exemplos práticos:</p>
+                <ul class="list-disc pl-5 space-y-2">
+                    <li>Marketplaces globais como Amazon e Mercado Livre</li>
+                    <li>Lojas virtuais próprias de marcas como Nike, Apple</li>
+                    <li>Serviços de assinatura como Netflix e Spotify</li>
+                </ul>
+                <p>O principal objetivo do e-commerce é facilitar o acesso a produtos e serviços, ampliando o alcance das empresas além das limitações geográficas e permitindo vendas em escala global com custos reduzidos.</p>
+            </div>
+        </section>
+
+        <!-- Loja Virtual X Marketplace -->
+        <section class="section-card p-6 sm:p-8" data-aos="fade-up">
+            <div class="flex items-start mb-6">
+                <div class="icon-container bg-blue-50 text-blue-600 mr-4">
+                    <i data-feather="git-merge" class="w-6 h-6"></i>
+                </div>
+                <h2 class="text-2xl font-semibold text-gray-800">Loja Virtual X E-commerce (Marketplace)</h2>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-gray-50 p-5 rounded-lg">
+                    <h3 class="font-semibold text-lg text-gray-800 mb-3 flex items-center">
+                        <i data-feather="home" class="w-5 h-5 mr-2 text-blue-600"></i> Loja Virtual
+                    </h3>
+                    <p class="text-gray-600 mb-3">Site próprio onde uma empresa vende seus produtos diretamente ao consumidor.</p>
+                    <p class="font-medium text-gray-700">Vantagens:</p>
+                    <ul class="list-disc pl-5 mb-3 text-gray-600">
+                        <li>Controle total sobre a marca</li>
+                        <li>Margens de lucro maiores</li>
+                        <li>Dados exclusivos dos clientes</li>
+                    </ul>
+                    <p class="font-medium text-gray-700">Desvantagens:</p>
+                    <ul class="list-disc pl-5 text-gray-600">
+                        <li>Custos de desenvolvimento e manutenção</li>
+                        <li>Necessidade de atrair tráfego</li>
+                    </ul>
+                </div>
+                <div class="bg-gray-50 p-5 rounded-lg">
+                    <h3 class="font-semibold text-lg text-gray-800 mb-3 flex items-center">
+                        <i data-feather="grid" class="w-5 h-5 mr-2 text-blue-600"></i> Marketplace
+                    </h3>
+                    <p class="text-gray-600 mb-3">Plataforma que reúne vários vendedores (ex: Amazon, Mercado Livre).</p>
+                    <p class="font-medium text-gray-700">Vantagens:</p>
+                    <ul class="list-disc pl-5 mb-3 text-gray-600">
+                        <li>Acesso a grande base de clientes</li>
+                        <li>Infraestrutura pronta</li>
+                        <li>Menor investimento inicial</li>
+                    </ul>
+                    <p class="font-medium text-gray-700">Desvantagens:</p>
+                    <ul class="list-disc pl-5 text-gray-600">
+                        <li>Concorrência acirrada</li>
+                        <li>Taxas e comissões</li>
+                        <li>Menor controle sobre a experiência</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Formas de Pagamento -->
+        <section class="section-card p-6 sm:p-8" data-aos="fade-up">
+            <div class="flex items-start mb-6">
+                <div class="icon-container bg-blue-50 text-blue-600 mr-4">
+                    <i data-feather="credit-card" class="w-6 h-6"></i>
+                </div>
+                <h2 class="text-2xl font-semibold text-gray-800">Formas de Pagamento no E-commerce</h2>
+            </div>
+            <div class="space-y-6">
+                <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-4">
+                    <div class="bg-gray-50 p-4 rounded-lg text-center">
+                        <i data-feather="credit-card" class="w-8 h-8 mx-auto text-blue-600 mb-2"></i>
+                        <p class="font-medium">Cartão de Crédito/Débito</p>
+                    </div>
+                    <div class="bg-gray-50 p-4 rounded-lg text-center">
+                        <i data-feather="file-text" class="w-8 h-8 mx-auto text-blue-600 mb-2"></i>
+                        <p class="font-medium">Boleto Bancário</p>
+                    </div>
+                    <div class="bg-gray-50 p-4 rounded-lg text-center">
+                        <i data-feather="dollar-sign" class="w-8 h-8 mx-auto text-blue-600 mb-2"></i>
+                        <p class="font-medium">Pix</p>
+                    </div>
+                    <div class="bg-gray-50 p-4 rounded-lg text-center">
+                        <i data-feather="smartphone" class="w-8 h-8 mx-auto text-blue-600 mb-2"></i>
+                        <p class="font-medium">Carteiras Digitais</p>
+                    </div>
+                </div>
+                <div class="text-gray-600 space-y-4">
+                    <p>A segurança nas transações é fundamental para o sucesso do e-commerce. Tecnologias como SSL, 3D Secure e criptografia protegem os dados dos clientes e aumentam a confiança nas compras online.</p>
+                    <p class="font-medium text-gray-700">Dicas para escolher formas de pagamento:</p>
+                    <ul class="list-disc pl-5 space-y-2">
+                        <li>Considere o perfil do seu público-alvo</li>
+                        <li>Ofereça opções variadas para aumentar conversões</li>
+                        <li>Priorize métodos seguros e confiáveis</li>
+                        <li>Analise custos e taxas de cada operadora</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Conclusão -->
+        <section class="section-card p-6 sm:p-8" data-aos="fade-up">
+            <div class="flex items-start mb-6">
+                <div class="icon-container bg-blue-50 text-blue-600 mr-4">
+                    <i data-feather="check-circle" class="w-6 h-6"></i>
+                </div>
+                <h2 class="text-2xl font-semibold text-gray-800">Conclusão</h2>
+            </div>
+            <div class="space-y-4 text-gray-600">
+                <p class="font-medium text-gray-700">Principais aprendizados:</p>
+                <ul class="list-disc pl-5 space-y-2">
+                    <li>E-commerce é o comércio realizado eletronicamente através da internet</li>
+                    <li>Tem papel fundamental no crescimento do comércio global</li>
+                    <li>Diferenças entre loja virtual própria e marketplace</li>
+                    <li>Importância de oferecer formas de pagamento seguras e variadas</li>
+                </ul>
+                <p class="pt-4">O e-commerce transformou radicalmente a forma como compramos e vendemos, abrindo novas oportunidades de negócios e democratizando o acesso ao mercado global. Quais serão as próximas tendências do futuro? Realidade aumentada, pagamentos por biometria, logística ultra-rápida? O futuro do comércio eletrônico promete continuar revolucionando nossa experiência de consumo.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-50 py-8 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto text-center text-gray-500">
+            <p>© 2023 Aula sobre E-commerce. Trabalho acadêmico desenvolvido por Alan, Giulia, Felipe e Jennifer.</p>
+            <div class="flex justify-center space-x-4 mt-4">
+                <a href="#" class="text-blue-600 hover:text-blue-800">
+                    <i data-feather="github"></i>
+                </a>
+                <a href="#" class="text-blue-600 hover:text-blue-800">
+                    <i data-feather="linkedin"></i>
+                </a>
+                <a href="#" class="text-blue-600 hover:text-blue-800">
+                    <i data-feather="mail"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+        feather.replace();
+    </script>
+</body>
+</html>
